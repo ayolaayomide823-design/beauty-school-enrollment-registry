@@ -1,0 +1,1 @@
+# beauty-school-enrollment-registry
